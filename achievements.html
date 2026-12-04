@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنجازاتي | Cyber Kids</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">🤖</span>
+        <span>Cyber <strong>Kids</strong></span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المنصة</a>
+        <a href="learning.html">عالم التعلم</a>
+        <a href="challenges.html">التحديات</a>
+        <a href="lab.html">المختبر</a>
+        <a href="achievements.html" class="active">إنجازاتي</a>
+    </nav>
+
+    <button class="accessibility-trigger" id="accessibilityToggle"
+        type="button" aria-expanded="false" aria-controls="accessibilityPanel">
+        ♿ سهولة الوصول
+    </button>
+
+</header>
+
+
+<main>
+
+    <!-- مقدمة الإنجازات -->
+
+    <section class="achievement-hero">
+
+        <div class="achievement-hero-content">
+
+            <span class="hero-badge">🏆 قاعة الأبطال الرقميين</span>
+
+            <h1>
+                إنجازاتك تصنع
+                <span>مستقبلك الرقمي!</span>
+            </h1>
+
+            <p>
+                كل درس تكمله وكل تحدٍ تنجح فيه يقربك من أن تصبح
+                بطلاً في الأمن السيبراني.
+                تابع تقدمك واجمع النجوم وافتح الشارات.
+            </p>
+
+        </div>
+
+        <div class="achievement-trophy">
+            🏆
+            <p>أنت بطل المستقبل!</p>
+        </div>
+
+    </section>
+
+
+    <!-- إحصائيات الطفل -->
+
+    <section class="achievement-summary">
+
+        <div class="achievement-stat">
+            <span>⭐</span>
+            <h2 id="totalStars">0</h2>
+            <p>مجموع النجوم</p>
+        </div>
+
+        <div class="achievement-stat">
+            <span>📚</span>
+            <h2 id="completedLessons">0</h2>
+            <p>الدروس المكتملة</p>
+        </div>
+
+        <div class="achievement-stat">
+            <span>🏆</span>
+            <h2 id="completedChallenges">0</h2>
+            <p>التحديات المكتملة</p>
+        </div>
+
+        <div class="achievement-stat">
+            <span>🧪</span>
+            <h2 id="completedLabs">0</h2>
+            <p>التجارب المكتملة</p>
+        </div>
+
+    </section>
+
+
+    <!-- مستوى التقدم -->
+
+    <section class="achievement-progress">
+
+        <div class="achievement-section-heading">
+            <span class="section-kicker">رحلتك التعليمية</span>
+            <h2>📊 مستوى تقدمك</h2>
+            <p>تابع المهارات التي اكتسبتها خلال رحلتك.</p>
+        </div>
+
+        <div class="achievement-progress-box">
+
+            <div class="achievement-progress-header">
+                <strong>إنجازات المنصة</strong>
+                <span id="achievementPercentage">0%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="achievementProgressBar"></div>
+            </div>
+
+            <p id="achievementProgressMessage">
+                ابدأ رحلتك التعليمية لتحصل على أول إنجاز!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- الشارات -->
+
+    <section class="badges-section">
+
+        <div class="achievement-section-heading">
+            <span class="section-kicker">مكافآتك</span>
+            <h2>🎖️ معرض الشارات</h2>
+            <p>اجمع الشارات من خلال إكمال الدروس والأنشطة والتحديات.</p>
+        </div>
+
+
+        <div class="badges-grid">
+
+            <div class="badge-card" id="badgeStarter">
+
+                <div class="badge-icon">🌟</div>
+
+                <h3>البطل المبتدئ</h3>
+
+                <p>عند إكمال أول درس تعليمي.</p>
+
+                <span class="badge-status" id="badgeStarterStatus">
+                    🔒 لم يتم الحصول عليها
+                </span>
+
+            </div>
+
+
+            <div class="badge-card" id="badgeKnowledge">
+
+                <div class="badge-icon">📚</div>
+
+                <h3>صديق المعرفة</h3>
+
+                <p>عند إكمال جميع الدروس التعليمية.</p>
+
+                <span class="badge-status" id="badgeKnowledgeStatus">
+                    🔒 لم يتم الحصول عليها
+                </span>
+
+            </div>
+
+
+            <div class="badge-card" id="badgeExplorer">
+
+                <div class="badge-icon">🧪</div>
+
+                <h3>المستكشف الذكي</h3>
+
+                <p>عند إكمال التجارب الثلاث في المختبر.</p>
+
+                <span class="badge-status" id="badgeExplorerStatus">
+                    🔒 لم يتم الحصول عليها
+                </span>
+
+            </div>
+
+
+            <div class="badge-card" id="badgeChampion">
+
+                <div class="badge-icon">🏆</div>
+
+                <h3>بطل التحديات</h3>
+
+                <p>عند إكمال التحديات الخمسة.</p>
+
+                <span class="badge-status" id="badgeChampionStatus">
+                    🔒 لم يتم الحصول عليها
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- رسالة روبو -->
+
+<!-- سجل نتائج التحديات -->
+
+<section class="challenge-history-section">
+
+    <div class="achievement-section-heading">
+        <span class="section-kicker">سجلك التعليمي</span>
+        <h2>📊 نتائج تحدياتي السابقة</h2>
+        <p>تابع أفضل نتائجك ومحاولاتك في التحديات الخمسة.</p>
+    </div>
+
+    <div class="challenge-history-list" id="challengeHistory">
+
+        <p class="history-empty">
+            🤖 لم تبدأ أي تحدٍ بعد. ابدأ مغامرتك الأولى!
+        </p>
+
+    </div>
+
+</section>
+
+    <section class="achievement-banner">
+
+        <div class="achievement-robot">🤖</div>
+
+        <div>
+            <h2>روبو فخور بك! 💙</h2>
+            <p>
+                لا تتوقف عن التعلم، فكل خطوة جديدة
+                تجعلك أكثر ذكاءً وأماناً في العالم الرقمي.
+            </p>
+        </div>
+
+        <a href="challenges.html" class="primary-button">
+            واصل التحدي 🚀
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- إعدادات سهولة الوصول -->
+
+<div class="accessibility-panel" id="accessibilityPanel" hidden>
+
+    <div class="accessibility-heading">
+        <h2>♿ سهولة الوصول</h2>
+        <button type="button" id="closeAccessibility">✕</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تكبير حجم الخط</span>
+        <button type="button" id="increaseFont">A+</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تصغير حجم الخط</span>
+        <button type="button" id="decreaseFont">A-</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تباين مرتفع</span>
+        <input type="checkbox" id="highContrast">
+    </div>
+
+    <div class="accessibility-option">
+        <span>ألوان بديلة</span>
+        <input type="checkbox" id="alternativeColors">
+    </div>
+
+    <div class="accessibility-option">
+        <span>تقليل الحركة</span>
+        <input type="checkbox" id="reduceMotion">
+    </div>
+
+    <button type="button" id="resetAccessibility"
+        class="reset-accessibility">
+        إعادة الإعدادات الافتراضية
+    </button>
+
+</div>
+
+
+<footer class="main-footer">
+    <div class="footer-brand">🤖 Cyber Kids</div>
+    <p>تعلم اليوم لتحمي نفسك غداً 💙</p>
+    <span>© 2026 Cyber Kids</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المختبر السيبراني | Cyber Kids</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">🤖</span>
+        <span>Cyber <strong>Kids</strong></span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المنصة</a>
+        <a href="learning.html">عالم التعلم</a>
+        <a href="challenges.html">التحديات</a>
+        <a href="lab.html" class="active">المختبر</a>
+        <a href="achievements.html">إنجازاتي</a>
+    </nav>
+
+    <button class="accessibility-trigger" id="accessibilityToggle"
+        type="button" aria-expanded="false" aria-controls="accessibilityPanel">
+        ♿ سهولة الوصول
+    </button>
+
+</header>
+
+
+<main>
+
+    <!-- مقدمة المختبر -->
+
+    <section class="lab-hero">
+
+        <div class="lab-hero-content">
+
+            <span class="hero-badge">🧪 منطقة التجارب الرقمية</span>
+
+            <h1>
+                مرحباً بك في
+                <span>المختبر السيبراني!</span>
+            </h1>
+
+            <p>
+                هنا تبدأ المغامرة الحقيقية!
+                جرب بنفسك واكتشف كيف تعمل أدوات الحماية الرقمية
+                وتعلم كيف تتعرف على المخاطر الإلكترونية.
+            </p>
+
+            <a href="#lab-activities" class="primary-button">
+                ابدأ التجربة 🚀
+            </a>
+
+        </div>
+
+        <div class="lab-hero-art">
+            <div class="lab-flask">🧪</div>
+            <h3>اكتشف، جرب، تعلم!</h3>
+        </div>
+
+    </section>
+
+
+    <!-- الأنشطة التفاعلية -->
+
+    <section class="lab-section" id="lab-activities">
+
+        <div class="lab-heading">
+            <span class="section-kicker">تجارب عملية</span>
+            <h2>اختر مختبرك وابدأ الاكتشاف</h2>
+            <p>ثلاث تجارب ممتعة لتصبح أكثر ذكاءً وأماناً على الإنترنت.</p>
+        </div>
+
+
+        <!-- النشاط الأول -->
+
+        <article class="lab-card" id="passwordLab">
+
+            <div class="lab-card-heading">
+                <div class="lab-card-icon password-lab-icon">🔐</div>
+
+                <div>
+                    <span class="lab-category">المختبر الأول</span>
+                    <h2>مختبر قوة كلمات المرور</h2>
+                </div>
+            </div>
+
+            <p class="lab-description">
+                هل تستطيع إنشاء كلمة مرور قوية؟
+                اكتب كلمة مرور تجريبية وشاهد كيف تتغير قوتها.
+            </p>
+
+            <div class="lab-input-area">
+
+                <label for="passwordInput">
+                    اكتب كلمة مرور تجريبية:
+                </label>
+
+                <div class="password-field">
+                    <input
+                        type="password"
+                        id="passwordInput"
+                        placeholder="مثال: BlueSky#2026"
+                        autocomplete="off"
+                        spellcheck="false">
+
+                    <button type="button" id="togglePassword"
+                        aria-label="إظهار أو إخفاء كلمة المرور">
+                        👁️
+                    </button>
+                </div>
+
+                <p class="lab-safety-note">
+                    🛡️ تنبيه: لا تكتب كلمة مرور حقيقية تستخدمها في حساباتك.
+                    استخدم كلمة تجريبية فقط.
+                </p>
+
+                <button type="button" class="primary-button"
+                    id="checkPassword">
+                    افحص قوة كلمة المرور
+                </button>
+
+                <div class="password-result" id="passwordResult"
+                    aria-live="polite">
+
+                    <div class="strength-header">
+                        <span>قوة كلمة المرور</span>
+                        <strong id="strengthLabel">لم يتم الفحص</strong>
+                    </div>
+
+                    <div class="strength-track">
+                        <div class="strength-fill" id="passwordStrengthBar"></div>
+                    </div>
+
+                    <p id="passwordFeedback">
+                        اكتب كلمة تجريبية ثم اضغط على فحص.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- النشاط الثاني -->
+
+        <article class="lab-card" id="phishingLab">
+
+            <div class="lab-card-heading">
+                <div class="lab-card-icon phishing-lab-icon">📩</div>
+
+                <div>
+                    <span class="lab-category">المختبر الثاني</span>
+                    <h2>مختبر صائد الرسائل المزيفة</h2>
+                </div>
+            </div>
+
+            <p class="lab-description">
+                أمامك رسالة تجريبية. اقرأها جيداً وحدد إذا كانت آمنة
+                أم تحتوي على علامات احتيال.
+            </p>
+
+            <div class="sample-message">
+
+                <div class="sample-message-header">
+                    <span>📨 رسالة تجريبية</span>
+                    <span class="sample-label">محاكاة تعليمية</span>
+                </div>
+
+                <h3>مبروك! لقد ربحت جائزة كبيرة! 🎁</h3>
+
+                <p>
+                    اضغط على الرابط التالي خلال خمس دقائق
+                    وأدخل كلمة مرورك وبياناتك لاستلام جائزتك.
+                </p>
+
+                <div class="fake-link">
+                    رابط تجريبي غير قابل للفتح
+                </div>
+
+                <p class="sample-sender">
+                    المرسل: مجهول
+                </p>
+
+            </div>
+
+            <h3 class="lab-question">
+                كيف تصنف هذه الرسالة؟
+            </h3>
+
+            <div class="lab-choice-buttons">
+
+                <button type="button" class="lab-choice"
+                    data-phishing-choice="safe">
+                    ✅ رسالة آمنة
+                </button>
+
+                <button type="button" class="lab-choice"
+                    data-phishing-choice="danger">
+                    🚨 رسالة مشبوهة
+                </button>
+
+            </div>
+
+            <p id="phishingFeedback" class="lab-feedback"
+                aria-live="polite" hidden></p>
+
+        </article>
+
+
+        <!-- النشاط الثالث -->
+
+        <article class="lab-card" id="informationLab">
+
+            <div class="lab-card-heading">
+                <div class="lab-card-icon information-lab-icon">🛡️</div>
+
+                <div>
+                    <span class="lab-category">المختبر الثالث</span>
+                    <h2>مختبر حماية المعلومات</h2>
+                </div>
+            </div>
+
+            <p class="lab-description">
+                روبو وجد مجموعة من المعلومات.
+                ساعده في تحديد المعلومات التي يجب الحفاظ على خصوصيتها.
+            </p>
+
+            <div class="information-scenario">
+
+                <div class="scenario-robot">🤖</div>
+
+                <div>
+                    <h3>روبو يحتاج مساعدتك!</h3>
+                    <p>اختر البطاقة ثم صنفها بشكل صحيح.</p>
+                </div>
+
+            </div>
+
+            <div class="classification-game">
+
+                <div class="data-item" id="dataItem">
+                    <span id="dataIcon">🔑</span>
+                    <h3 id="dataName">كلمة المرور</h3>
+                </div>
+
+                <div class="lab-choice-buttons">
+
+                    <button type="button" class="lab-choice"
+                        data-data-type="private">
+                        🔒 معلومة خاصة
+                    </button>
+
+                    <button type="button" class="lab-choice"
+                        data-data-type="public">
+                        🌐 معلومة عامة
+                    </button>
+
+                </div>
+
+                <p id="classificationFeedback" class="lab-feedback"
+                    aria-live="polite" hidden></p>
+
+                <div class="classification-progress">
+                    <span id="classificationCounter">المعلومة 1 من 5</span>
+
+                    <button type="button" id="nextDataItem" disabled>
+                        المعلومة التالية ←
+                    </button>
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- نهاية المختبر -->
+
+    <section class="lab-banner">
+
+        <div class="banner-robot">🤖</div>
+
+        <div>
+            <h2>أحسنت أيها المستكشف الرقمي!</h2>
+            <p>
+                كل تجربة جديدة تمنحك معرفة تساعدك على حماية نفسك.
+            </p>
+        </div>
+
+        <a href="challenges.html" class="primary-button">
+            انتقل إلى التحديات 🏆
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- سهولة الوصول -->
+
+<div class="accessibility-panel" id="accessibilityPanel" hidden>
+
+    <div class="accessibility-heading">
+        <h2>♿ سهولة الوصول</h2>
+        <button type="button" id="closeAccessibility">✕</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تكبير حجم الخط</span>
+        <button type="button" id="increaseFont">A+</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تصغير حجم الخط</span>
+        <button type="button" id="decreaseFont">A-</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تباين مرتفع</span>
+        <input type="checkbox" id="highContrast">
+    </div>
+
+    <div class="accessibility-option">
+        <span>ألوان بديلة</span>
+        <input type="checkbox" id="alternativeColors">
+    </div>
+
+    <div class="accessibility-option">
+        <span>تقليل الحركة</span>
+        <input type="checkbox" id="reduceMotion">
+    </div>
+
+    <button type="button" id="resetAccessibility"
+        class="reset-accessibility">
+        إعادة الإعدادات الافتراضية
+    </button>
+
+</div>
+
+
+<footer class="main-footer">
+    <div class="footer-brand">🤖 Cyber Kids</div>
+    <p>تعلم اليوم لتحمي نفسك غداً 💙</p>
+    <span>© 2026 Cyber Kids</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحديات | Cyber Kids</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">🤖</span>
+        <span>Cyber <strong>Kids</strong></span>
+    </a>
+
+    <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المنصة</a>
+        <a href="learning.html">عالم التعلم</a>
+        <a href="challenges.html" class="active">التحديات</a>
+        <a href="lab.html">المختبر</a>
+        <a href="achievements.html">إنجازاتي</a>
+    </nav>
+
+    <button class="accessibility-trigger" id="accessibilityToggle"
+        type="button" aria-expanded="false" aria-controls="accessibilityPanel">
+        ♿ سهولة الوصول
+    </button>
+
+</header>
+
+
+<main>
+
+    <!-- مقدمة التحديات -->
+
+    <section class="challenge-hero">
+
+        <div class="challenge-hero-content">
+
+            <span class="hero-badge">🏆 أكاديمية الأبطال الرقميين</span>
+
+            <h1>
+                هل أنت مستعد
+                <span>لتحدي الأبطال؟</span>
+            </h1>
+
+            <p>
+                أمامك خمسة تحديات ممتعة لاختبار مهاراتك
+                في الأمن السيبراني. أجب عن الأسئلة الصحيحة
+                واجمع النجوم وافتح إنجازات جديدة!
+            </p>
+
+            <a href="#challenge-list" class="primary-button">
+                اكتشف التحديات 🚀
+            </a>
+
+        </div>
+
+        <div class="challenge-hero-art">
+            <div class="challenge-trophy">🏆</div>
+            <span>بطل الأمن السيبراني يبدأ من هنا!</span>
+        </div>
+
+    </section>
+
+
+    <!-- إحصائيات التحديات -->
+
+    <section class="challenge-stats">
+
+        <div class="challenge-stat">
+            <span>🎯</span>
+            <strong>5</strong>
+            <p>تحديات ممتعة</p>
+        </div>
+
+        <div class="challenge-stat">
+            <span>⭐</span>
+            <strong id="challengeStars">0</strong>
+            <p>نجومك</p>
+        </div>
+
+        <div class="challenge-stat">
+            <span>🏅</span>
+            <strong id="challengeCompleted">0 / 5</strong>
+            <p>التحديات المكتملة</p>
+        </div>
+
+    </section>
+
+
+    <!-- بطاقات التحديات الخمسة -->
+
+    <section class="challenge-list-section" id="challenge-list">
+
+        <div class="challenge-section-heading">
+            <span class="section-kicker">اختبر قدراتك</span>
+            <h2>اختر تحديك وابدأ المغامرة!</h2>
+            <p>كل تحدٍ يعلمك مهارة جديدة لحماية نفسك على الإنترنت.</p>
+        </div>
+
+
+        <div class="challenge-grid">
+
+
+            <!-- التحدي الأول -->
+
+            <article class="challenge-card">
+
+                <div class="challenge-card-top personal-theme">
+                    <span class="challenge-icon">🔐</span>
+                    <span class="challenge-level">المستوى الأول</span>
+                </div>
+
+                <div class="challenge-card-content">
+
+                    <span class="challenge-category">الخصوصية الرقمية</span>
+
+                    <h3>حراس المعلومات الشخصية</h3>
+
+                    <p>
+                        اكتشف المعلومات التي يجب الحفاظ على سريتها،
+                        وتعلم كيف تحمي خصوصيتك.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>❓ 3 أسئلة</span>
+                        <span>⭐ مكافأة نجوم</span>
+                    </div>
+
+                    <button class="primary-button challenge-start"
+                        data-challenge="personal">
+                        ابدأ التحدي ←
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- التحدي الثاني -->
+
+            <article class="challenge-card">
+
+                <div class="challenge-card-top password-theme">
+                    <span class="challenge-icon">🔑</span>
+                    <span class="challenge-level">المستوى الثاني</span>
+                </div>
+
+                <div class="challenge-card-content">
+
+                    <span class="challenge-category">حماية الحسابات</span>
+
+                    <h3>خبير كلمات المرور</h3>
+
+                    <p>
+                        اختبر قدرتك على اكتشاف كلمات المرور القوية
+                        وحماية حساباتك الرقمية.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>❓ 3 أسئلة</span>
+                        <span>⭐ مكافأة نجوم</span>
+                    </div>
+
+                    <button class="primary-button challenge-start"
+                        data-challenge="password">
+                        ابدأ التحدي ←
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- التحدي الثالث -->
+
+            <article class="challenge-card">
+
+                <div class="challenge-card-top phishing-theme">
+                    <span class="challenge-icon">📩</span>
+                    <span class="challenge-level">المستوى الثالث</span>
+                </div>
+
+                <div class="challenge-card-content">
+
+                    <span class="challenge-category">الأمن الإلكتروني</span>
+
+                    <h3>صائد الرسائل المزيفة</h3>
+
+                    <p>
+                        اكتشف الرسائل الاحتيالية والروابط المشبوهة
+                        قبل أن تقع في فخ المحتالين.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>❓ 3 أسئلة</span>
+                        <span>⭐ مكافأة نجوم</span>
+                    </div>
+
+                    <button class="primary-button challenge-start"
+                        data-challenge="phishing">
+                        ابدأ التحدي ←
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- التحدي الرابع -->
+
+            <article class="challenge-card">
+
+                <div class="challenge-card-top browsing-theme">
+                    <span class="challenge-icon">🌐</span>
+                    <span class="challenge-level">المستوى الرابع</span>
+                </div>
+
+                <div class="challenge-card-content">
+
+                    <span class="challenge-category">التصفح الآمن</span>
+
+                    <h3>مستكشف الإنترنت الذكي</h3>
+
+                    <p>
+                        اختر التصرفات الصحيحة عند زيارة المواقع
+                        والتعامل مع الروابط على الإنترنت.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>❓ 3 أسئلة</span>
+                        <span>⭐ مكافأة نجوم</span>
+                    </div>
+
+                    <button class="primary-button challenge-start"
+                        data-challenge="browsing">
+                        ابدأ التحدي ←
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- التحدي الخامس -->
+
+            <article class="challenge-card">
+
+                <div class="challenge-card-top device-theme">
+                    <span class="challenge-icon">💻</span>
+                    <span class="challenge-level">المستوى الخامس</span>
+                </div>
+
+                <div class="challenge-card-content">
+
+                    <span class="challenge-category">حماية الأجهزة</span>
+
+                    <h3>حارس الأجهزة الذكي</h3>
+
+                    <p>
+                        تعلم كيف تحمي أجهزتك من المخاطر
+                        وتحافظ على تحديثها وأمانها.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>❓ 3 أسئلة</span>
+                        <span>⭐ مكافأة نجوم</span>
+                    </div>
+
+                    <button class="primary-button challenge-start"
+                        data-challenge="devices">
+                        ابدأ التحدي ←
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- رسالة روبو -->
+
+    <section class="challenge-footer-banner">
+
+        <div class="challenge-banner-robot">🤖</div>
+
+        <div class="challenge-banner-text">
+            <h2>روبو يؤمن بقدراتك!</h2>
+            <p>كل إجابة صحيحة تقربك من لقب بطل الأمن السيبراني.</p>
+        </div>
+
+        <a href="achievements.html" class="primary-button">
+            شاهد إنجازاتك 🏆
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- نافذة التحدي التفاعلي -->
+
+<div class="modal" id="challengeModal" hidden>
+
+    <div class="modal-box">
+
+        <button class="close-button" id="closeChallenge"
+            type="button" aria-label="إغلاق">✖</button>
+
+        <div id="challengePlay">
+
+            <div class="robot-small">🤖</div>
+
+            <span class="section-kicker" id="challengeLevel"></span>
+
+            <h2 id="challengeTitle">تحدي Cyber Kids</h2>
+
+            <p id="challengeCounter"></p>
+
+            <div class="challenge-progress-track">
+                <div class="challenge-progress-fill"
+                    id="challengeProgressBar"></div>
+            </div>
+
+            <h3 id="challengeQuestion"></h3>
+
+            <div id="challengeAnswers"></div>
+
+            <p id="challengeFeedback" class="feedback" hidden></p>
+
+            <p id="challengeScore">⭐ النقاط: 0</p>
+
+            <button id="nextChallengeQuestion"
+                class="primary-button" disabled>
+                السؤال التالي
+            </button>
+
+        </div>
+
+
+        <div id="challengeResult" hidden>
+
+            <div class="robot-small">🏆</div>
+
+            <h2>أحسنت! انتهى التحدي</h2>
+
+            <h3 id="challengeFinalScore"></h3>
+
+            <p id="challengeFinalMessage"></p>
+
+            <div id="challengeReward"></div>
+
+            <button id="retryChallenge" class="primary-button">
+                إعادة التحدي
+            </button>
+
+            <button id="finishChallenge" class="secondary-button">
+                إغلاق
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- سهولة الوصول -->
+
+<div class="accessibility-panel" id="accessibilityPanel" hidden>
+
+    <div class="accessibility-heading">
+        <h2>♿ سهولة الوصول</h2>
+        <button type="button" id="closeAccessibility">✕</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تكبير حجم الخط</span>
+        <button type="button" id="increaseFont">A+</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تصغير حجم الخط</span>
+        <button type="button" id="decreaseFont">A-</button>
+    </div>
+
+    <div class="accessibility-option">
+        <span>تباين مرتفع</span>
+        <input type="checkbox" id="highContrast">
+    </div>
+
+    <div class="accessibility-option">
+        <span>ألوان بديلة</span>
+        <input type="checkbox" id="alternativeColors">
+    </div>
+
+    <div class="accessibility-option">
+        <span>تقليل الحركة</span>
+        <input type="checkbox" id="reduceMotion">
+    </div>
+
+    <button type="button" id="resetAccessibility"
+        class="reset-accessibility">
+        إعادة الإعدادات الافتراضية
+    </button>
+
+</div>
+
+
+<footer class="main-footer">
+    <div class="footer-brand">🤖 Cyber Kids</div>
+    <p>تعلم اليوم لتحمي نفسك غداً 💙</p>
+    <span>© 2026 Cyber Kids</span>
+</footer>
+
+
+</body>
+</html>
